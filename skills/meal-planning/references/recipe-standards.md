@@ -1,0 +1,7 @@
+# Recipe standards
+
+Use [the recipe template](../../../templates/recipe.md). Assign stable lowercase kebab-case ID, category, created/updated dates and status (`proposed`, `tested`, `needs-revision`, `approved`, `family-favorite`, `archived`). Promote status only from actual feedback; proposed is not tested.
+
+Use US measurements and Fahrenheit unless requested otherwise; differentiate weight vs volume, ingredient form and salt type where material. State yield and adult/child portions when applicable, active and total time, equipment with needed capacity, exact quantities including oil, seasoning, sauces, toppings, garnishes and accompaniments. Give explicit steps with measurements, settings, durations, visual and temperature doneness markers, sequencing and safe handling. Mark ranges/to-taste items honestly rather than creating false precision; make reserved mixtures and fractions clear. Provide substitutions, serving, storage/reheating and evidence links. Validate scaling, especially seasoning, leavening, cook time, pan area and cooking batch size; times do not necessarily scale with yield. Separate cooking time estimates from observed results. Verify food safety using authoritative current guidance when needed.
+
+Keep recipe sources reusable and independent from AI knowledge. When used in a plan, record ID/version or commit where available and preserve complete occasion-specific quantities and instructions in the plan snapshot.

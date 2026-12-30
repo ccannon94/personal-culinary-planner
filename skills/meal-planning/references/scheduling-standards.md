@@ -1,0 +1,19 @@
+# Integrated cooking guide and scheduling
+
+Use [meal-plan](../../../templates/meal-plan.md), [shopping-list](../../../templates/shopping-list.md), [cook-plan](../../../templates/cook-plan.md) and [metadata](../../../templates/meal-metadata.yaml) templates for comprehensive plans. Keep the following in the dated plan folder: menu, shopping list, ingredients, cook plan, metadata, editable diagrams and chart sources, finalized exports where applicable. Simple meals need only appropriate files.
+
+## Guide contents
+
+1. **Meal overview:** menu, occasion, counts, cost and cost/person, elapsed and active time, prep start, serving milestones, equipment and assumptions. Distinguish consumed ingredient cost from full-package checkout estimate where useful.
+2. **Shopping checklist:** organize by department; separate buy, pantry verify and fuel/consumables verify. Show required total, recommended sufficient package count/size and estimated or verified cost as appropriate. Include every ingredient (even tiny amounts, grease, garnishes, sauces, dessert accompaniments) and needed supplies.
+3. **Dish ingredients:** precise amounts for each component, marinade, sauce, glaze, topping and accompaniment.
+4. **Equipment setup:** configure real zones/racks and capacity, cookware and probe placement, settings, airflow, safe raw/ready-to-eat separation. Use functional labeled diagrams, not decorative images. Verify burner count and model-specific instructions when uncertain. Include preheat and temperature transition times.
+5. **Master cook plan:** one chronological sequence across all dishes/appliances, including prep, cook, rest, hold, plating and serve. Each checkbox task states time, dish, appliance, settings, exact ingredient amounts used, duration, dependency, measurable/visual endpoint and next action. Repeat measurements inline rather than sending the cook back to ingredient tables. Never say only “mix the dry seasonings,” “make the topping,” “add remaining ingredients” or similar. Explicitly name every measurement and previously prepared mixture, when made and how much used.
+6. **Service:** plan backward from serving milestones; normally appetizer first, mains/sides together, dessert according to bake/rest/serving requirements. Respect requested simultaneous finish. Allow for preheat, pressure buildup/release, temp changes, cleaning, transfers, safe resting/holding and plating. Distinguish active vs unattended tasks and resolve single-cook conflicts. Avoid holding crispy foods unnecessarily.
+7. **Gantt:** aligned time scale, labeled prep, appliance and dish tasks, temperature transitions, overlapping passive activities, rest/hold, plate, serving milestones and critical path. Derive from master schedule. Verify matching start/end times and realistic resources. Keep editable or reproducible inputs; standalone Gantt PDF if requested/useful.
+8. **Checkpoints and contingencies:** target internal temps and texture/visual endpoints, expected progress, early/late meat, delayed preheat, delayed sides, overbrowning, safe holding, unavailable ingredients, weather and capacity. Change schedule, switch to oven or delay sides where appropriate. Safety and actual doneness override clock times. Consult manufacturer and authoritative food safety guidance when needed.
+9. **Presentation:** practical family-style plating, serving vessels, included garnishes and contrast without needless cost.
+
+## Timing principles
+
+Estimate task durations as ranges; schedule checks and buffers before the critical path, not at the serving deadline. If a task depends on temperature rather than time, mark the fallback and adjust later tasks/Gantt accordingly. Reconcile cooking time against preheat, pressure, transitions, rest and plate. Verify each appliance can physically fit all simultaneous items at the required temperature. Never assume equipment performance or a previous meal was cooked just because it was planned.

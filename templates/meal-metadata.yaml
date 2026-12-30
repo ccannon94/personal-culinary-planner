@@ -1,0 +1,17 @@
+id: descriptive-meal-id
+created: null
+intended_cooking_date: null
+status: proposed
+adult_servings: null
+child_servings: null
+target_serving_time: null
+budget_target_usd: null
+budget_basis: null
+estimated_consumed_cost_usd: null
+estimated_checkout_cost_usd: null
+actual_grocery_cost_usd: null
+equipment: []
+recipes: []
+# Each recipe may include id, version or Git commit.
+feedback_entries: []
+assumptions: []

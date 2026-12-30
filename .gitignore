@@ -1,0 +1,28 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+# Local secrets and scratch
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+scratch/
+tmp/
+.cache/
+build/
+dist/
+renders/
+debug-images/
